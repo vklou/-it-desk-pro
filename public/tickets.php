@@ -70,7 +70,7 @@ require __DIR__ . '/../app/views/header.php';
       <?php foreach ($tickets as $t): ?>
         <tr>
           <td><?= (int) $t['id'] ?></td>
-          <td><?= e($t['title']) ?></td>
+          <td><a href="ticket.php?id=<?= (int) $t['id'] ?>" class="text-decoration-none"><?= e($t['title']) ?></a></td>
           <td><?= e(lname($t, 'category')) ?></td>
           <td><span class="badge text-bg-<?= e(PRIORITY_BADGES[$t['priority']]) ?>"><?= te('priority.' . $t['priority']) ?></span></td>
           <td><span class="badge text-bg-<?= e(STATUS_BADGES[$t['status']]) ?>"><?= te('status.' . $t['status']) ?></span></td>

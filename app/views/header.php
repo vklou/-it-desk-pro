@@ -14,6 +14,9 @@
     <li class="nav-item"><a class="nav-link" href="dashboard.php"><?= te('nav.dashboard') ?></a></li>
     <li class="nav-item"><a class="nav-link" href="tickets.php"><?= te('nav.tickets') ?></a></li>
     <li class="nav-item"><a class="nav-link" href="ticket_new.php"><?= te('nav.new_ticket') ?></a></li>
+    <?php if ($u["role"] === "admin"): ?>
+    <li class="nav-item"><a class="nav-link" href="users.php"><?= te("nav.users") ?></a></li>
+    <?php endif; ?>
   </ul>
   <div class="text-white ms-auto">
     <?= e($u['name']) ?> (<?= te('role.' . $u['role']) ?>)
